@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075675734616",
+    "project_id": "mapv1-dd5f2",
+    "storage_bucket": "mapv1-dd5f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075675734616:android:72ed32e59c1d52a5f5602d",
+        "android_client_info": {
+          "package_name": "com.example.mapv1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaBJbZijPGcWb1DBySSFTHnrtSf1RKYrY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
